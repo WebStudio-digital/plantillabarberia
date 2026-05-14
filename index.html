@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roddrii Barber | Barbería & Estilo</title>
+    <link rel="stylesheet" href="./css/estilo.css">
+    <!-- Iconos externos para diseño limpio -->
+    <link rel="stylesheet" href="cloudflare.com">
+</head>
+<body>
+
+    <!-- NAV / ENCABEZADO -->
+        <!-- NAV / ENCABEZADO MODIFICADO -->
+    <header class="header">
+        <div class="logo">
+        <img src="./img/logo.jpeg" alt="Logo Rodribarber" class="logo-img">
+        RODDRII<span>BARBER</span>
+    </div>
+        
+        <!-- Contenedor del Menú Hamburguesa -->
+        <div class="nav-container">
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <span class="menu-text">MENU</span>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </button>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="./pages/cortes.html">Cortes</a></li>
+                    <li><a href="./pages/accesorios.html">Accesorios</a></li>
+                    <li><a href="./pages/turnos.html">Turnos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Estilo y Precisión en Cada Corte</h1>
+            <p>Atención personalizada y las últimas tendencias urbanas en Buenos Aires.</p>
+            <div class="hero-actions">
+                <a href="#turnos" class="btn-primary">Reservar Turno</a>
+                <a href="#precios" class="btn-secondary">Ver Precios</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRECIOS / SERVICIOS -->
+    <section id="precios" class="services">
+        <h2>Nuestros Servicios</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-info">
+                    <h3>Corte Clásico / Urbano</h3>
+                    <p>Incluye asesoramiento de imagen y lavado.</p>
+                </div>
+                <span class="price">$---</span>
+            </div>
+            <div class="service-card">
+                <div class="service-info">
+                    <h3>Perfilado de Barba</h3>
+                    <p>Navaja, toalla premium y aceites hidratantes.</p>
+                </div>
+                <span class="price">$---</span>
+            </div>
+            <div class="service-card">
+                <div class="service-info">
+                    <h3>Combo Roddrii</h3>
+                    <p>Corte completo + barba + cejas de diseño.</p>
+                </div>
+                <span class="price">$---</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION / RESERVAS -->
+    <section id="turnos" class="cta-section">
+        <h2>¿Listo para cambiar tu look?</h2>
+        <p>Hacé clic abajo para coordinar tu día y horario por WhatsApp de forma inmediata.</p>
+        <!-- Reemplazar el número ficticio por el real del cliente -->
+        <a href="wa.me" class="btn-whatsapp" target="_blank">
+            <i class="fab fa-whatsapp"></i> Agendar por WhatsApp
+        </a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>&copy; 2026 Roddrii Barber. Todos los derechos reservados.</p>
+        <div class="social-links">
+            <a href="instagram.com" target="_blank"><i class="fab fa-instagram"></i> @roddrii.barber</a>
+        </div>
+    </footer>
+
+</body>
+<script src="./js/script.js"></script>
+</html>

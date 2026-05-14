@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos & Accesorios | Roddrii Barber</title>
+    <!-- Reutilizamos el archivo CSS global -->
+    <link rel="stylesheet" href="../css/estilo.css">
+    <!-- Iconos externos -->
+    <link rel="stylesheet" href="cloudflare.com">
+</head>
+<body>
+
+    <!-- NAV / ENCABEZADO -->
+    <header class="header">
+        <div class="logo">
+        <img src="../img/logo.jpeg" alt="Logo Rodribarber" class="logo-img">
+        RODDRII<span>BARBER</span>
+    </div>
+        
+        <div class="nav-container">
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <span class="menu-text">MENU</span>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </button>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="./cortes.html">Cortes</a></li>
+                    <li><a href="#">Accesorios</a></li>
+                    <li><a href="./turnos.html">Turnos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SECCIÓN CATÁLOGO DE PRODUCTOS -->
+    <main id="productos" class="accesorios-section">
+        <div class="section-header">
+            <a href="../index.html" class="btn-back"><i class="fas fa-arrow-left"></i> Volver al Inicio</a>
+            <h2>Cuidado & Estilo</h2>
+            <p>Productos seleccionados para mantener tu corte y barba impecables todos los días.</p>
+        </div>
+        
+        <div class="productos-grid">
+            <!-- Producto 1 -->
+            <div class="producto-card">
+                <div class="producto-img">
+                    <img src="../img/pomada.jpg" alt="Pomada Modeladora">
+                </div>
+                <div class="producto-info">
+                    <h3>Cera Matte Premium</h3>
+                    <p class="producto-desc">Fijación fuerte con acabado opaco natural. Base acuosa de fácil lavado.</p>
+                    <div class="producto-footer">
+                        <span class="producto-precio">$---</span>
+                        <a href="wa.me" target="_blank" class="btn-comprar">Encargar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="producto-card">
+                <div class="producto-img">
+                    <img src="../img/barba.jpg" alt="Aceite para barba">
+                </div>
+                <div class="producto-info">
+                    <h3>Óleo Hidratante Barba</h3>
+                    <p class="producto-desc">Nutre profundamente el vello facial y suaviza la piel. Aroma amaderado.</p>
+                    <div class="producto-footer">
+                        <span class="producto-precio">$---</span>
+                        <a href="wa.me" target="_blank" class="btn-comprar">Encargar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 3 -->
+            <div class="producto-card">
+                <div class="producto-img">
+                    <img src="../img/gorra.jpg" alt="Gorra Streetwear">
+                </div>
+                <div class="producto-info">
+                    <h3>Gorra Urbana Roddrii</h3>
+                    <p class="producto-desc">Snapback negra con bordado de alta definición en contraste. Edición limitada.</p>
+                    <div class="producto-footer">
+                        <span class="producto-precio">$---</span>
+                        <a href="wa.me" target="_blank" class="btn-comprar">Encargar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>&copy; 2026 Roddrii Barber. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- INTERACTIVIDAD DEL MENÚ -->
+  <script src="../js/script.js"></script>
+</body>
+</html>

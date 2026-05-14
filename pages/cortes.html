@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Cortes | Roddrii Barber</title>
+    <!-- Reutilizamos el mismo archivo CSS para mantener los estilos globales -->
+    <link rel="stylesheet" href="../css/estilo.css">
+    <!-- Iconos externos -->
+    <link rel="stylesheet" href="cloudflare.com">
+</head>
+<body>
+
+    <!-- NAV / ENCABEZADO (Enlace de retorno a Inicio) -->
+    <header class="header">
+        <div class="logo">
+        <img src="../img/logo.jpeg" alt="Logo Rodribarber" class="logo-img">
+        RODDRII<span>BARBER</span>
+    </div>
+        
+        <div class="nav-container">
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <span class="menu-text">MENU</span>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </button>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="#">Cortes</a></li>
+                    <li><a href="../pages/accesorios.html">Accesorios</a></li>
+                    <li><a href="./turnos.html">Turnos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SECCIÓN PRINCIPAL DE CORTES -->
+    <main id="cortes-galeria" class="cortes-section">
+        <div class="section-header">
+            <a href="../index.html" class="btn-back"><i class="fas fa-arrow-left"></i> Volver al Inicio</a>
+            <h2>Catálogo de Estilos</h2>
+            <p>Explorá nuestra galería de trabajos reales. Diseños urbanos y cortes clásicos con acabado premium.</p>
+        </div>
+        
+        <div class="cortes-grid">
+            <!-- Corte 1 -->
+            <div class="corte-card">
+                <div class="corte-img-container">
+                    <img src="../img/texturizado.jpg" alt="Corte Texturizado High Fade">
+                </div>
+                <div class="corte-info">
+                    <span class="corte-tag">Tendencia</span>
+                    <h3>Textured Crop + High Fade</h3>
+                    <p>Textura intensa en la parte superior con un degrade alto y limpio a navaja.</p>
+                </div>
+            </div>
+
+            <!-- Corte 2 -->
+            <div class="corte-card">
+                <div class="corte-img-container">
+                    <img src="../img/mulletmoderno.jpg" alt="Mullet Moderno">
+                </div>
+                <div class="corte-info">
+                    <span class="corte-tag">Urbano</span>
+                    <h3>Modern Mullet</h3>
+                    <p>Laterales sutilmente rebajados manteniendo volumen y fluidez en la zona de la nuca.</p>
+                </div>
+            </div>
+
+            <!-- Corte 3 -->
+            <div class="corte-card">
+                <div class="corte-img-container">
+                    <img src="../img/buzzcutlinea.jpg" alt="Buzz Cut con Líneas">
+                </div>
+                <div class="corte-info">
+                    <span class="corte-tag">Diseño</span>
+                    <h3>Buzz Cut + Hair Design</h3>
+                    <p>Rapado milimétrico uniforme acompañado de líneas geométricas personalizadas.</p>
+                </div>
+            </div>
+
+            <!-- Corte 4 (Nuevo espacio para expandir la galería) -->
+            <div class="corte-card">
+                <div class="corte-img-container">
+                    <img src="../img/taperfade.jpg" alt="Classic Taper Fade">
+                </div>
+                <div class="corte-info">
+                    <span class="corte-tag">Clásico</span>
+                    <h3>Classic Taper Fade</h3>
+                    <p>Degradé natural en patillas y nuca, ideal para un look de oficina prolijo pero moderno.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>&copy; 2026 Roddrii Barber. Todos los derechos reservados.</p>
+        <div class="social-links">
+            <a href="instagram.com" target="_blank"><i class="fab fa-instagram"></i> @roddrii.barber</a>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVIDAD DEL MENÚ -->
+    <script src="../js/script.js"></script>
+</body>
+</html>

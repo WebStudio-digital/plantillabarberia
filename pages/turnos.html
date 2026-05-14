@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva de Turnos | Roddrii Barber</title>
+    <link rel="stylesheet" href="../css/estilo.css">
+    <link rel="stylesheet" href="cloudflare.com">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+        <img src="../img/logo.jpeg" alt="Logo Rodribarber" class="logo-img">
+        RODDRII<span>BARBER</span>
+    </div>
+        
+        <div class="nav-container">
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <span class="menu-text">MENU</span>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </button>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="./cortes.html">Cortes</a></li>
+                    <li><a href="./accesorios.html">Accesorios</a></li>
+                    <li><a href="#agenda">Turnos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="agenda" class="turnos-section">
+        <div class="section-header">
+            <a href="../index.html" class="btn-back"><i class="fas fa-arrow-left"></i> Volver al Inicio</a>
+            <h2>Reserva tu Turno</h2>
+            <p>Seleccioná un día de la semana y elegí el bloque horario que mejor te quede.</p>
+        </div>
+
+        <div class="dias-selector">
+            <button class="dia-btn active"><span>Lun</span><small>18</small></button>
+            <button class="dia-btn"><span>Mar</span><small>19</small></button>
+            <button class="dia-btn"><span>Mié</span><small>20</small></button>
+            <button class="dia-btn"><span>Jue</span><small>21</small></button>
+            <button class="dia-btn"><span>Vie</span><small>22</small></button>
+            <button class="dia-btn"><span>Sáb</span><small>23</small></button>
+        </div>
+
+        <div class="horarios-container">
+            <h3 class="agenda-subtitle">Horarios para hoy</h3>
+            
+            <div class="horarios-grid">
+                <button class="hora-card" data-hora="10:00">
+                    <span class="time">10:00 AM</span>
+                    <span class="status">Disponible</span>
+                </button>
+
+                <button class="hora-card" data-hora="11:00">
+                    <span class="time">11:00 AM</span>
+                    <span class="status">Disponible</span>
+                </button>
+
+                <button class="hora-card ocupado" disabled>
+                    <span class="time">12:00 PM</span>
+                    <span class="status">Ocupado</span>
+                </button>
+
+                <button class="hora-card" data-hora="14:00">
+                    <span class="time">02:00 PM</span>
+                    <span class="status">Disponible</span>
+                </button>
+
+                <button class="hora-card ocupado" disabled>
+                    <span class="time">15:00 PM</span>
+                    <span class="status">Ocupado</span>
+                </button>
+
+                <button class="hora-card" data-hora="16:00">
+                    <span class="time">04:00 PM</span>
+                    <span class="status">Disponible</span>
+                </button>
+
+                <button class="hora-card" data-hora="17:00">
+                    <span class="time">05:00 PM</span>
+                    <span class="status">Disponible</span>
+                </button>
+
+                <button class="hora-card" data-hora="18:00">
+                    <span class="time">06:00 PM</span>
+                    <span class="status">Disponible</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="reserva-confirmar" id="confirmarBox">
+            <p>Seleccionaste el turno de las <strong id="horaSeleccionada">--:--</strong></p>
+            <a href="wa.me" id="whatsappLink" target="_blank" class="btn-whatsapp">
+                <i class="fab fa-whatsapp"></i> Confirmar por WhatsApp
+            </a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Roddrii Barber. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Vinculación limpia al script externo -->
+    <script src="../js/turnos.js"></script>
+</body>
+</html>
